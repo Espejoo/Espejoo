@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7c6d3">
+  <title>Un lugar para nosotros ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+   <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="iconofofi.png">
+</head>
+<body>
+  <div class="bg-glow glow-one"></div><div class="bg-glow glow-two"></div>
+  <div id="hearts" aria-hidden="true"></div>
+
+
+    <!-- Reproductor de fondo: se carga al entrar con el PIN -->
+    <iframe id="bgMusic" class="bg-music" title="Canción de fondo"
+      allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1" aria-hidden="true"></iframe>
+
+  <main id="pinScreen" class="gate-screen">
+    <div class="gate-card">
+      <div class="gate-heart">♡</div>
+      <p class="eyebrow">UN PEQUEÑO UNIVERSO</p>
+      <h1>Solo para <em>nosotros</em></h1>
+      <p class="muted">Hay recuerdos que merecen tener su propio lugar.</p>
+      <div class="pin-dots" id="pinDots"><i></i><i></i><i></i><i></i></div>
+      <div class="keypad" id="keypad">
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button class="key-muted" data-key="clear">⌫</button><button data-key="0">0</button><button class="key-muted" data-key="enter">♡</button>
+      </div>
+      <p id="pinError" class="error" aria-live="polite">Ingrese el código de 4 dígitos</p>
+      <p class="tiny">Una página hecha con cariño ♡</p>
+    </div>
+  </main>
+
+  <div id="site" class="hidden">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Inicio"><span class="brand-heart">♡</span><span class="brand-letters">L <small>+</small> S</span></a>
+      <nav><a href="#carta">Carta</a><a href="#momentos">Felicidad</a><a href="#nuestro-dia">Nuestro día</a></nav>
+      <button class="icon-button" id="openSettings" aria-label="Personalizar página" title="Personalizar">⚙</button>
+    </header>
+
+    <section id="inicio" class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> UN LUGAR QUE ES NUESTRO</p>
+        <h1>Mi parte favorita<br>de la vida es <em>usted.</em></h1>
+        <p class="hero-sub">Luciano <span class="heart-inline">♡</span> Sofia</p>
+        <p class="hero-description">Entre tantos días, lugares y personas, qué bonito que la vida nos haya encontrado, mi princesa.</p>
+        <a class="primary-button" href="#carta">Descubra nuestra historia <span>↓</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-photo"><img src="foto-08.jpeg" alt="Un recuerdo de nosotros"></div>
+        <span class="floating-note note-one">mi lugar favorito ♡</span>
+        <span class="floating-note note-two">usted + yo</span>
+        <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
+      </div>
+      <div class="scroll-cue">DESLICE PARA VER MÁS <span>↓</span></div>
+    </section>
+    <section id="carta" class="letter-section section-wrap">
+      <div class="section-heading">
+        <p class="eyebrow">PALABRAS QUE QUIERO QUE GUARDE</p>
+        <h2>Un mensaje <em>para usted</em></h2>
+        <p>No siempre encuentro las palabras perfectas, pero siempre tengo algo que decirle.</p>
+      </div>
+      <article class="letter-card">
+        <div class="letter-top"><span>PARA MI PRINCESA</span><span>♡</span></div>
+        <div id="loveMessage" class="letter-content">
+          <p>Mi amor, quisiera que por un momento pudiera verse como la veo yo, para que entienda lo maravillosa que es y lo mucho que significa para mí. Usted es de las cosas más bonitas que me ha regalado la vida, y no hay día en que no agradezca tenerla conmigo.</p>
+          <p>Perdóneme por todas esas veces en las que, en vez de hacerla sentir amada, termino haciéndola llorar de tristeza. Créame que jamás quisiera ser el motivo de sus lágrimas, porque si de algo estoy seguro, es que usted merece un amor que le dé tranquilidad, seguridad y felicidad.</p>
+          <p>Me gustaría tanto poder hacerla llorar, pero esta vez de felicidad, cumplir ese deseo suyo de sentirse tan amada que no le alcancen las palabras para explicar lo feliz que es. Quiero ser esa persona que la abrace cuando todo esté mal, que celebre cada logro suyo y que le recuerde lo increíble que es, incluso cuando usted misma lo olvide.</p>
+          <p>No quiero prometerle que nunca voy a equivocarme, pero sí quiero demostrarle que estoy dispuesto a aprender, cambiar y mejorar por usted y por nosotros. Ojalá pudiera darle un poquito de todo el amor que siento, porque ni con mil palabras podría explicarle lo importante que es para mí.</p>
+          <p>Yo la quiero en mis días buenos, en los difíciles, en mis planes y en mi futuro. Si tuviera que volver a elegir, volvería a elegirla a usted, una y mil veces. La amo muchísimo, mi niña, y perdón por las veces que no he sabido demostrárselo como merece. ♡</p>
+        </div>
+        <div class="letter-sign">Con todo mi amor, <em>Luciano</em></div>
+      </article>
+    </section>
+
+    <section id="momentos" class="gallery-section section-wrap">
+      <div class="section-heading">
+        <p class="eyebrow">CADA SONRISA, CADA DÍA</p>
+        <h2>Su <em>felicidad</em> es mi motivación</h2>
+        <p>Verla sonreír es lo que me impulsa a dar lo mejor de mí cada día.</p>
+      </div>
+      <div class="carousel" id="carousel" aria-roledescription="carrusel" aria-label="Fotos de nuestros momentos">
+        <div class="carousel-track" id="carouselTrack">
+          <button class="photo-card" data-photo="foto-01.jpeg"><img src="foto-01.jpeg" alt="Recuerdo 1" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-02.jpeg"><img src="foto-02.jpeg" alt="Recuerdo 2" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-03.jpeg"><img src="foto-03.jpeg" alt="Recuerdo 3" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-04.jpeg"><img src="foto-04.jpeg" alt="Recuerdo 4" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-05.jpeg"><img src="foto-05.jpeg" alt="Recuerdo 5" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-06.jpeg"><img src="foto-06.jpeg" alt="Recuerdo 6" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-07.jpeg"><img src="foto-07.jpeg" alt="Recuerdo 7" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-08.jpeg"><img src="foto-08.jpeg" alt="Recuerdo 8" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-09.jpeg"><img src="foto-09.jpeg" alt="Recuerdo 9" loading="lazy"><span class="polaroid-note">♡</span></button>
+          <button class="photo-card" data-photo="foto-10.jpeg"><img src="foto-10.jpeg" alt="Recuerdo 10" loading="lazy"><span class="polaroid-note">♡</span></button>
+        </div>
+        <button class="carousel-btn prev" id="prevSlide" aria-label="Foto anterior">‹</button>
+        <button class="carousel-btn next" id="nextSlide" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="dots" id="carouselDots"></div>
+    </section>
+
+    <section id="nuestro-dia" class="date-section section-wrap">
+      <div class="date-card">
+        <div class="date-icon">✧</div>
+        <p class="eyebrow">EL DÍA EN QUE COMENZÓ ALGO BONITO</p>
+        <h2>Nuestro <em>día</em></h2>
+        <div class="date-display"><span>29</span><div><strong>ABRIL</strong><small>2025</small></div></div>
+        <p class="counter-label">Y desde entonces han pasado...</p>
+        <div class="counter" id="counter">
+          <div><strong id="days">0</strong><span>DÍAS</span></div>
+          <div><strong id="hours">00</strong><span>HORAS</span></div>
+          <div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+          <div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+        </div>
+        <p class="date-footnote">Un día especial, y todos los que todavía nos esperan. ♡</p>
+      </div>
+    </section>
+    <footer><div class="footer-heart">♡</div><p>Hecho con cariño, solo para usted, mi princesa.</p><span>LUCIANO & SOFIA · 2025 — ∞</span></footer>
+  </div>
+
+  <button class="music-pill hidden" id="musicPill" aria-label="Pausar o reproducir la canción"><span class="note">♫</span><span id="musicPillText">Pausar canción</span></button>
+
+  <div id="lightbox" class="lightbox hidden"><button id="closeLightbox" aria-label="Cerrar">×</button><img id="lightboxImage" src="" alt="Fotografía ampliada"></div>
+
+  <aside id="settingsPanel" class="settings-panel">
+    <div class="settings-head"><div><p class="eyebrow">HÁGALO A SU MANERA</p><h2>Personalizar</h2></div><button id="closeSettings" class="close-button" aria-label="Cerrar">×</button></div>
+    <p class="settings-label">Elija el tema perfecto</p>
+    <div class="theme-grid">
+      <button data-theme="blue"><i></i>Azul</button><button data-theme="red" class="selected"><i></i>Rosa</button>
+      <button data-theme="yellow"><i></i>Dorado</button><button data-theme="green"><i></i>Verde</button>
+      <button data-theme="purple"><i></i>Violeta</button><button data-theme="orange"><i></i>Durazno</button>
+    </div>
+    <label class="toggle-row"><span><b>Tiempo juntos</b><small>Mostrar el contador de tiempo juntos</small></span><input id="toggleCounter" type="checkbox" checked><i></i></label>
+    <div class="pin-change"><span class="lock">🔒</span><div><b>Protegida con PIN</b><small>Cambie el código de acceso de 4 dígitos.</small><input id="newPin" type="password" inputmode="numeric" maxlength="4" placeholder="Nuevo PIN"><button id="savePin" class="secondary-button">Guardar PIN</button></div></div>
+    <p class="settings-note">Los cambios de tema y secciones se guardan en este navegador.</p>
+  </aside>
+  <div id="settingsBackdrop" class="backdrop"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+ 
+<!-- Estilos del botón -->
+<style>
+  #mute-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    background: rgba(20, 20, 25, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+
+  #mute-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(35, 35, 45, 0.9);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+
+  #mute-btn:active {
+    transform: scale(0.96);
+  }
+
+  #mute-btn svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+</style>
+
+<!-- Botón con icono -->
+<button id="mute-btn" type="button" aria-label="Silenciar sonido">
+  <svg id="icono-sonido" viewBox="0 0 24 24">
+    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+  </svg>
+  <span id="texto-sonido">Sonido</span>
+</button>
+
+<audio id="mi-audio" src="Ojitos de Miel - (Video Con Letras) - T3R Elemento - DEL Records 2020.mp3" autoplay loop></audio>
+
+<script>
+  const btn = document.getElementById("mute-btn");
+  const audio = document.getElementById("mi-audio");
+  const icono = document.getElementById("icono-sonido");
+  const texto = document.getElementById("texto-sonido");
+  let estaMuteado = false;
+
+  const svgActivo = '<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>';
+  const svgMute = '<path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>';
+
+  window.addEventListener("DOMContentLoaded", () => {
+    audio.play().catch(() => {
+      document.addEventListener("click", () => {
+        if (!estaMuteado) audio.play();
+      }, { once: true });
+    });
+  });
+
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    estaMuteado = !estaMuteado;
+    audio.muted = estaMuteado;
+    icono.innerHTML = estaMuteado ? svgMute : svgActivo;
+    texto.textContent = estaMuteado ? "Muteado" : "Sonido";
+  });
+  audio.volume = 0.25;
+</script>
+</body>
+</html>
